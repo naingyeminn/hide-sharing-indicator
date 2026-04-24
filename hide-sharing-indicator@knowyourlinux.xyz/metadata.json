@@ -1,0 +1,7 @@
+{
+  "name": "Hide Screen Sharing Indicator",
+  "description": "Manually removes the screen sharing icon from the top panel",
+  "uuid": "hide-sharing-indicator@knowyourlinux.xyz",
+  "shell-version": ["45", "46", "47", "50"],
+  "url": ""
+}
